@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mem0 Shared Memory"
+  short_description: "Use shared Hermes/Codex memory safely"
+  default_prompt: "Use $mem0-shared-memory to search shared Hermes/Codex memory before answering."

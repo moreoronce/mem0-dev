@@ -1,0 +1,4 @@
+name: mem0-local
+version: 1.0.0
+description: "Mem0 Self-Hosted — semantic memory for Hermes Agent using local Mem0 server at 10.0.0.10:8000."
+pip_dependencies: []

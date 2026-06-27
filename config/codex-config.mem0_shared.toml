@@ -1,0 +1,5 @@
+[mcp_servers.mem0_shared]
+command = 'C:\Users\moreo\AppData\Local\OpenAI\Codex\runtimes\cua_node\1b23c930bdf84ed6\bin\node.exe'
+args = ['C:\Users\moreo\.codex\mcp\mem0-shared\server.mjs']
+startup_timeout_sec = 30
+

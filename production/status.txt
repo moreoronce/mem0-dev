@@ -1,0 +1,10 @@
+2026-06-27T20:22:20+08:00
+NAMES          STATUS       IMAGE
+mem0-service   Up 3 hours   local-mem0-server:latest
+mem0-qdrant    Up 10 days   qdrant/qdrant:latest
+
+# files
+-rw-r--r-- 1 root root   1243 Jun 17 06:29 /opt/stacks/mem0/compose.yaml
+-rw-r--r-- 1 root root    443 Jun 17 06:29 /opt/stacks/mem0/.env
+-rw-r--r-- 1 root root 555652 Jun 27 20:18 /opt/stacks/mem0/mem0_monit.jsonl
+-rw-r--r-- 1 root root  92251 Jun 27 17:40 /opt/stacks/mem0/server.py
